@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Radar</title>
+  <style>
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #222; background: #fff; }
+    header { max-width: 1450px; margin: 0 auto; padding: 16px 24px 0; }
+    header p { margin: 4px 0; color: #555; font-size: 14px; }
+    .radar-wrap { overflow-x: auto; }
+    #radar { display: block; margin: 0 auto; }
+    footer { max-width: 1450px; margin: 0 auto; padding: 0 24px 24px; font-size: 12px; color: #777; }
+    a { color: #0b62a4; }
+  </style>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://zalando.github.io/tech-radar/release/radar-0.12.js"></script>
+  <script src="entries.js"></script>
+</head>
+<body>
+  <header>
+    <p>個人開発で試した技術を4つの輪（Adopt / Trial / Assess / Hold）で評価したものです。点をクリックすると、その技術の感想が開きます。</p>
+  </header>
+  <div class="radar-wrap"><svg id="radar"></svg></div>
+  <footer>
+    レーダー図は <a href="https://github.com/zalando/tech-radar">zalando/tech-radar</a>（MIT License）を使っています。
+    考え方は <a href="https://www.thoughtworks.com/radar">Thoughtworks Technology Radar</a> にならっています。
+    元データ: <a id="src" href="#">radar/entries</a>
+  </footer>
+  <script>
+    document.getElementById("src").href = window.RADAR_REPO_URL + "/tree/main/radar/entries";
+    radar_visualization({
+      repo_url: window.RADAR_REPO_URL + "/tree/main/radar",
+      svg_id: "radar",
+      width: 1450,
+      height: 1000,
+      scale: 1.0,
+      colors: { background: "#fff", grid: "#bbb", inactive: "#ddd" },
+      font_family: "Arial, Helvetica",
+      title: "Tech Radar",
+      date: window.RADAR_DATE ? "最終更新 " + window.RADAR_DATE : "",
+      // quadrant 番号は 0=右下, 1=左下, 2=左上, 3=右上（scripts/build.py と対応）
+      quadrants: [
+        { name: "Languages & Frameworks" },
+        { name: "Platforms" },
+        { name: "Techniques" },
+        { name: "Tools" }
+      ],
+      rings: [
+        { name: "ADOPT",  color: "#5ba300" },
+        { name: "TRIAL",  color: "#009eb0" },
+        { name: "ASSESS", color: "#c7ba00" },
+        { name: "HOLD",   color: "#e09b96" }
+      ],
+      print_layout: true,
+      links_in_new_tabs: true,
+      entries: window.RADAR_ENTRIES
+    });
+  </script>
+</body>
+</html>
