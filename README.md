@@ -14,7 +14,7 @@
 <!-- stats:start -->
 | セクション | いまの状況 |
 | --- | --- |
-| [TIL](til/README.md) | **0** 件（0 テーマ） |
+| [TIL](til/README.md) | **1** 件（1 テーマ） |
 | [CS基礎](cs/README.md) | `░░░░░░░░░░░░░░░░░░░░` **0 / 460** 項目（0%）・ノート 0 件 |
 | [テックレーダー](radar/README.md) | **0** 技術（Adopt 0 / Trial 0 / Assess 0 / Hold 0） |
 <!-- stats:end -->
@@ -22,7 +22,7 @@
 ## 最新の記録
 
 <!-- recent:start -->
-- まだ記録がありません
+- 2026-12-20 [TIL] [Platform アプリケーションビルダー 学習メモ：苦手分野まとめ](til/salesforce/platform-app-builder-weak-points.md)
 <!-- recent:end -->
 
 ---
