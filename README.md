@@ -14,7 +14,7 @@
 <!-- stats:start -->
 | セクション | いまの状況 |
 | --- | --- |
-| [TIL](til/README.md) | **1** 件（1 テーマ） |
+| [TIL](til/README.md) | **2** 件（2 テーマ） |
 | [CS基礎](cs/README.md) | `░░░░░░░░░░░░░░░░░░░░` **0 / 460** 項目（0%）・ノート 1 件 |
 | [テックレーダー](radar/README.md) | **1** 技術（Adopt 0 / Trial 1 / Assess 0 / Hold 0） |
 <!-- stats:end -->
@@ -22,6 +22,7 @@
 ## 最新の記録
 
 <!-- recent:start -->
+- 2026-12-20 [TIL] [Platform アプリケーションビルダー 学習メモ：苦手分野まとめ](til/salesforce/platform-app-builder-weak-points.md)
 - 2026-12-12 [TIL] [直前のコミットメッセージを直す](til/git/amend-last-commit-message.md)
 - 2026-12-12 [Radar] [GitHub Actions（Trial）](radar/entries/github-actions.md)
 - 2026-12-12 [CS] [Big-O 記法（漸近記法）](cs/notes/algorithms/big-o.md)
