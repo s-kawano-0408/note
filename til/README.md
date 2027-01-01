@@ -2,12 +2,13 @@
 
 <!-- このファイルは scripts/build.py が自動生成します。手で編集しないでください。 -->
 
-個人開発で学んだことの記録です。合計 **8** 件。
+個人開発で学んだことの記録です。合計 **9** 件。
 
 書き方は [templates/til.md](../templates/til.md) と [ルートの README](../README.md#tilを追加する) を参照してください。
 
-## salesforce（8）
+## salesforce（9）
 
+- [Platform デベロッパー 学習メモ：承認プロセス・検索・レコードトリガーフロー](salesforce/platform-developer-approval-search-and-record-triggered-flow.md) - 2027-01-01
 - [Platform デベロッパー 学習メモ：データモデリング・数式と入力規則・データ管理](salesforce/platform-developer-data-modeling-and-data-management.md) - 2026-12-31
 - [Platform デベロッパー 学習メモ：トリガーのテストとテストデータ](salesforce/platform-developer-apex-trigger-tests-and-test-data.md) - 2026-12-27
 - [Agentblazer Champion 2026 学習メモ：AI のデータとプロンプトの基本](salesforce/agentblazer-champion-data-and-prompts.md) - 2026-12-25
